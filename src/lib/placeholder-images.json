@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "web-dev",
+      "description": "Web Development category",
+      "imageUrl": "https://images.unsplash.com/photo-1667372531881-6f975b1c86db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29kaW5nJTIwcHJvZ3JhbW1pbmd8ZW58MHx8fHwxNzcwMjEyNDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coding programming"
+    },
+    {
+      "id": "data-structures",
+      "description": "Data Structures category",
+      "imageUrl": "https://images.unsplash.com/photo-1675495666589-94cdafbcfcc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbGdvcml0aG0lMjBjb21wdXRlcnxlbnwwfHx8fDE3NzAzMDk0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "algorithm computer"
+    },
+    {
+      "id": "backend-dev",
+      "description": "Backend Development category",
+      "imageUrl": "https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXJ2ZXIlMjBkYXRhYmFzZXxlbnwwfHx8fDE3NzAzMDk0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "server database"
+    },
+    {
+      "id": "competitive-prog",
+      "description": "Competitive Programming category",
+      "imageUrl": "https://images.unsplash.com/photo-1579403124614-197f69d8187b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2Z0d2FyZSUyMGRldmVsb3BtZW50fGVufDB8fHx8MTc3MDE5MTc1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software development"
+    }
+  ]
 }
