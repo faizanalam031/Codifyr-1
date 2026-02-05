@@ -66,7 +66,7 @@ export default function Home() {
           </h1>
           <p className="mb-8 text-lg opacity-90 leading-relaxed">
             Join a coding group, share a real-time editor, and learn from developers around the world.
-            Whether you are a beginner or a pro, CodeCollab is your workspace.
+            Whether you are a beginner or a pro, Codifyr is your workspace.
           </p>
           <div className="flex flex-wrap gap-4">
             <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">

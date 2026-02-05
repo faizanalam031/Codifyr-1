@@ -51,7 +51,7 @@ export function AppSidebar() {
             <Code2 className="h-5 w-5" />
           </div>
           <span className="text-xl font-bold tracking-tight text-primary font-headline group-data-[collapsible=icon]:hidden">
-            CodeCollab
+            Codifyr
           </span>
         </Link>
       </SidebarHeader>

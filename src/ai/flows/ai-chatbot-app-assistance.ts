@@ -1,9 +1,9 @@
-// This file is used to provide AI chatbot assistance for the CodeCollab application.
+// This file is used to provide AI chatbot assistance for the Codifyr application.
 
 'use server';
 
 /**
- * @fileOverview This file defines a Genkit flow for providing AI chatbot assistance within the CodeCollab application.
+ * @fileOverview This file defines a Genkit flow for providing AI chatbot assistance within the Codifyr application.
  *
  * The chatbot is designed to answer user questions about the application's features and usage.
  *
@@ -33,7 +33,7 @@ const appAssistancePrompt = ai.definePrompt({
   name: 'appAssistancePrompt',
   input: {schema: AppAssistanceInputSchema},
   output: {schema: AppAssistanceOutputSchema},
-  prompt: `You are a chatbot assistant for the CodeCollab application, a collaborative coding platform.
+  prompt: `You are a chatbot assistant for the Codifyr application, a collaborative coding platform.
   Your role is to answer user questions about the application's features, usage, and available functionalities.
   Focus on providing clear, concise, and helpful information related to the application and coding-related topics.
   Do not answer any question outside of this scope.

@@ -1,4 +1,4 @@
-# **App Name**: CodeCollab
+# **App Name**: Codifyr
 
 ## Core Features:
 

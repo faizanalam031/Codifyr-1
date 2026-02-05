@@ -29,9 +29,9 @@ import { toast } from "@/hooks/use-toast"
 import Link from "next/link"
 
 const mockMembers = [
-  { id: 1, name: "Sarah Connor", email: "sarah@codecollab.io", role: "Leader", level: "Intermediate" },
-  { id: 2, name: "Alex Rivers", email: "alex@codecollab.io", role: "Contributor", level: "Advanced" },
-  { id: 3, name: "Jamie Fox", email: "jamie@codecollab.io", role: "Viewer", level: "Beginner" },
+  { id: 1, name: "Sarah Connor", email: "sarah@codifyr.io", role: "Leader", level: "Intermediate" },
+  { id: 2, name: "Alex Rivers", email: "alex@codifyr.io", role: "Contributor", level: "Advanced" },
+  { id: 3, name: "Jamie Fox", email: "jamie@codifyr.io", role: "Viewer", level: "Beginner" },
 ]
 
 export default function GroupManagePage({ params }: { params: { id: string } }) {

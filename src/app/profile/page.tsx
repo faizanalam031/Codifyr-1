@@ -81,7 +81,7 @@ export default function ProfilePage() {
                   <Label htmlFor="email">Email Address</Label>
                   <div className="relative">
                     <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-                    <Input id="email" defaultValue="sarah@codecollab.io" className="pl-10" />
+                    <Input id="email" defaultValue="sarah@codifyr.io" className="pl-10" />
                   </div>
                 </div>
               </div>

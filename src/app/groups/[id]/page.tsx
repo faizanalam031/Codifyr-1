@@ -36,7 +36,7 @@ const mockEditorUsers = [
 ]
 
 export default function GroupEditorPage({ params }: { params: { id: string } }) {
-  const [code, setCode] = useState(`// Welcome to CodeCollab Shared Editor
+  const [code, setCode] = useState(`// Welcome to Codifyr Shared Editor
 // Start coding together with your team
 
 function helloWorld() {
@@ -49,7 +49,7 @@ helloWorld();`)
   const [chatOpen, setChatOpen] = useState(false)
   const [sidebarTab, setSidebarTab] = useState<'chat' | 'stats' | 'members'>('chat')
   const [messages, setMessages] = useState<{role: 'user' | 'bot', text: string}[]>([
-    { role: 'bot', text: 'Hello! I am your CodeCollab Assistant. How can I help you with your code today?' }
+    { role: 'bot', text: 'Hello! I am your Codifyr Assistant. How can I help you with your code today?' }
   ])
   const [inputMessage, setInputMessage] = useState('')
   const [isLoading, setIsLoading] = useState(false)

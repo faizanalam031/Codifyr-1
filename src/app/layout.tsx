@@ -6,7 +6,7 @@ import { AppSidebar } from "@/components/app-sidebar";
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'CodeCollab - Learn & Code Together',
+  title: 'Codifyr - Learn & Code Together',
   description: 'Collaborative coding platform for teams of all skill levels.',
 };
 
